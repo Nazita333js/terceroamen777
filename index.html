@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Miguel Tech explica cómo la tecnología influye en la educación, la salud, el trabajo y el campo en Colombia.">
+  <meta name="author" content="HUGO ENRIQUE MALDONADO RAMOS">
+  <title>Miguel Tech | La tecnología en Colombia</title>
+  <style>
+    :root {
+      --fondo: #f3f6fb;
+      --blanco: #fff;
+      --tinta: #10233a;
+      --gris: #46566b;
+      --azul: #174fa3;
+      --oscuro: #0b2445;
+      --amarillo: #ffda55;
+      --borde: #d9e3f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--fondo);
+      color: var(--tinta);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    a { color: var(--azul); text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid #b04814;
+      outline-offset: 4px;
+    }
+    .contenedor { width: min(1080px, 92%); margin-inline: auto; }
+    .salto { position: absolute; left: -9999px; }
+    .salto:focus {
+      left: 1rem; top: 1rem; z-index: 1;
+      background: var(--blanco); padding: .75rem;
+    }
+    .barra { background: var(--blanco); border-bottom: 1px solid var(--borde); }
+    .barra .contenedor {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: .5rem 2rem; padding-block: 1rem;
+    }
+    .marca { font-weight: 850; font-size: 1.25rem; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+    nav a { font-weight: 650; }
+    .portada {
+      padding-block: clamp(3rem, 9vw, 7rem);
+      background: linear-gradient(125deg, var(--oscuro), #16498d);
+      color: var(--blanco);
+      border-bottom: 6px solid var(--amarillo);
+    }
+    .etiqueta {
+      display: inline-block; margin: 0;
+      letter-spacing: .12em; font-size: .8rem; font-weight: 800;
+      text-transform: uppercase; color: var(--amarillo);
+    }
+    h1, h2, h3 { line-height: 1.15; }
+    h1 { font-size: clamp(3rem, 9vw, 6rem); margin: .35rem 0 .75rem; }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0 0 1rem; }
+    h3 { margin: 0 0 .75rem; }
+    .portada p:not(.etiqueta) { max-width: 60ch; font-size: 1.2rem; }
+    .boton {
+      display: inline-block; margin-top: .5rem; padding: .7rem 1.1rem;
+      background: var(--amarillo); color: var(--oscuro);
+      border-radius: .55rem; font-weight: 800; text-decoration: none;
+    }
+    .boton:hover { background: #ffe68b; }
+    main { padding-block: 2.75rem; }
+    section + section { margin-top: 3.25rem; }
+    .introduccion { max-width: 72ch; }
+    .cuadricula {
+      display: grid; gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+    }
+    .tarjeta, .panel, details {
+      background: var(--blanco); border: 1px solid var(--borde);
+      border-radius: .9rem; padding: 1.25rem;
+    }
+    .tarjeta p, .panel p, details p { color: var(--gris); }
+    .tarjeta p:last-child, .panel p:last-child, details p:last-child { margin-bottom: 0; }
+    .numero {
+      display: inline-block; margin-bottom: .8rem; padding: .15rem .5rem;
+      background: #e8f0ff; color: var(--azul); border-radius: .35rem;
+      font-size: .85rem; font-weight: 800;
+    }
+    li + li { margin-top: .65rem; }
+    details + details { margin-top: .75rem; }
+    summary { cursor: pointer; font-weight: 750; }
+    footer { background: var(--oscuro); color: var(--blanco); padding-block: 2rem; }
+    footer a { color: var(--amarillo); }
+    footer p { margin: .35rem 0; }
+  </style>
+</head>
+<body id="inicio">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header>
+    <div class="barra">
+      <div class="contenedor">
+        <a class="marca" href="#inicio">Miguel Tech</a>
+        <nav aria-label="Navegación principal">
+          <a href="#impacto">Impacto</a>
+          <a href="#retos">Retos</a>
+          <a href="#preguntas">Preguntas</a>
+          <a href="#fuentes">Fuentes</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="portada">
+      <div class="contenedor">
+        <p class="etiqueta">Colombia · Sociedad digital</p>
+        <h1>Miguel Tech</h1>
+        <p>La importancia de la tecnología en Colombia: cómo ayuda a aprender, trabajar, cuidar la salud y resolver problemas cotidianos.</p>
+        <a class="boton" href="#impacto">Explorar su impacto ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <section class="introduccion" aria-labelledby="importancia">
+      <h2 id="importancia">¿Por qué importa la tecnología?</h2>
+      <p>En Colombia, la tecnología puede acercar servicios y oportunidades a personas que viven lejos de los centros urbanos. Permite, por ejemplo, estudiar con materiales digitales, vender productos a clientes de otras regiones o hacer un trámite sin desplazarse. Pero sus beneficios dependen de que las personas tengan acceso a una conexión asequible, a dispositivos y a formación para usarlos.</p>
+    </section>
+
+    <section id="impacto">
+      <h2>Seis formas en que la tecnología aporta al país</h2>
+      <div class="cuadricula">
+        <article class="tarjeta">
+          <span class="numero" aria-hidden="true">01</span>
+          <h3>Educación</h3>
+          <p>Las plataformas educativas, las bibliotecas digitales y los simuladores ofrecen otras maneras de aprender. Cuando la conexión es inestable, descargar guías con anticipación permite seguir estudiando sin internet.</p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="numero" aria-hidden="true">02</span>
+          <h3>Trabajo y emprendimiento</h3>
+          <p>Un pequeño negocio puede crear un catálogo digital, recibir pedidos y llegar a clientes fuera de su municipio. Las herramientas de colaboración también facilitan el trabajo a distancia cuando el oficio lo permite.</p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="numero" aria-hidden="true">03</span>
+          <h3>Salud</h3>
+          <p>La telemedicina puede facilitar algunas consultas de orientación o seguimiento. Complementa la atención presencial, especialmente cuando llegar a un centro de salud requiere un viaje largo, pero no sustituye una urgencia ni un examen físico necesario.</p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="numero" aria-hidden="true">04</span>
+          <h3>Campo colombiano</h3>
+          <p>Los pronósticos del clima ayudan a decidir cuándo sembrar o cosechar. Los sensores de humedad pueden orientar el riego y la consulta de precios de mercado ayuda a comparar opciones antes de vender.</p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="numero" aria-hidden="true">05</span>
+          <h3>Servicios públicos</h3>
+          <p>Los portales oficiales permiten consultar requisitos y, cuando el trámite está habilitado, presentar solicitudes en línea. Mantener canales presenciales evita excluir a quienes no pueden usar internet.</p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="numero" aria-hidden="true">06</span>
+          <h3>Medioambiente</h3>
+          <p>Las alertas meteorológicas, los mapas y el monitoreo satelital ayudan a detectar riesgos como inundaciones e incendios. Esa información sirve para preparar respuestas y avisar a las comunidades.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="retos">
+      <h2>Los retos de una Colombia conectada</h2>
+      <div class="panel">
+        <ul>
+          <li><strong>Brecha digital:</strong> ampliar la cobertura no basta. También se necesitan planes asequibles, equipos y alternativas en zonas donde la señal es inestable.</li>
+          <li><strong>Formación:</strong> saber buscar información, verificar fuentes y usar herramientas digitales es tan importante como disponer de ellas.</li>
+          <li><strong>Seguridad y privacidad:</strong> usa contraseñas distintas, activa la verificación en dos pasos y no compartas claves ni códigos de verificación por chat.</li>
+          <li><strong>Accesibilidad:</strong> los servicios deben poder usarse desde un celular, con teclado y con lectores de pantalla, además de contar con alternativas cuando sea necesario.</li>
+          <li><strong>Residuos electrónicos:</strong> reparar y reutilizar equipos cuando sea posible reduce el desperdicio. Cuando ya no sirvan, llévalos a puntos autorizados de recolección.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Qué es la brecha digital?</summary>
+        <p>Es la diferencia entre quienes pueden acceder a las herramientas digitales y aprovecharlas, y quienes enfrentan barreras como el costo, la falta de cobertura, la falta de equipos o la falta de formación.</p>
+      </details>
+      <details>
+        <summary>¿Cómo puedo reconocer un mensaje sospechoso?</summary>
+        <p>Desconfía si te presiona para actuar rápido, pide información personal o incluye un enlace inesperado. En lugar de seguir el enlace, abre por tu cuenta el sitio oficial y verifica el aviso.</p>
+      </details>
+      <details>
+        <summary>¿Cómo puedo empezar a mejorar mis habilidades digitales?</summary>
+        <p>Elige una tarea concreta, como hacer una hoja de cálculo o verificar una noticia, y practícala. También puedes consultar la oferta de formación del SENA o preguntar en una biblioteca de tu municipio.</p>
+      </details>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes para seguir aprendiendo</h2>
+      <div class="panel">
+        <ul>
+          <li><a href="https://www.mintic.gov.co/">Ministerio TIC</a>: políticas y programas de conectividad y transformación digital.</li>
+          <li><a href="https://www.dane.gov.co/">DANE</a>: estadísticas sobre acceso y uso de tecnologías en los hogares.</li>
+          <li><a href="https://www.sena.edu.co/">SENA</a>: oferta de formación técnica y digital.</li>
+          <li><a href="https://www.ideam.gov.co/">IDEAM</a>: pronósticos, alertas e información ambiental.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p><strong>Miguel Tech</strong> · Tecnología en Colombia</p>
+      <p>Responsable de la página: <strong>HUGO ENRIQUE MALDONADO RAMOS</strong></p>
+      <p><a href="#inicio">Volver al inicio ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>
